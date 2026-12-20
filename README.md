@@ -1,4 +1,4 @@
-# MeppsMedia by P. de Jong
+by P. de Jong
 
 
 
